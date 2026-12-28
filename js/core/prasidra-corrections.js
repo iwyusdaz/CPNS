@@ -16,9 +16,13 @@ function fixItem(it){if(!it||typeof it.q!=="string")return;var p=C[key(it.q)];if
  it._fixed=1;n++}
 function run(){
  try{for(var k in QZ){if(Array.isArray(QZ[k]))QZ[k].forEach(fixItem)}}catch(e){}
+ /* Arena rows: TWK/TIU = [sub,q,o,key,e,pk]; TKP = [sub,q,o,scores,e,pk] */
  try{var AN=window.__ARENA_NEW||{};for(var k2 in AN)AN[k2].forEach(function(x){
-  fixItem({get q(){return x[1]},get o(){return x[2]},get a(){return x[3]},set a(v){x[3]=v},
-           get e(){return x[4]},set e(v){x[4]=v},get s(){return x[5]},set s(v){x[5]=v}})})}catch(e){}
+  var tkp=Array.isArray(x[3]);
+  fixItem({get q(){return x[1]},get o(){return x[2]},
+   get a(){return tkp?undefined:x[3]},set a(v){if(!tkp)x[3]=v},
+   get e(){return x[4]},set e(v){x[4]=v},
+   get s(){return tkp?x[3]:undefined},set s(v){if(tkp)x[3]=v}})})}catch(e){}
  ["SKD_DRILL_EXTRA","SKD_DRILL_HARD","TBL36","TBL90","TKP16H"].forEach(function(nm){
   try{var arr=window[nm];if(!arr)return;if(Array.isArray(arr))arr.forEach(fixItem);
   else Object.keys(arr).forEach(function(k3){var v=arr[k3];if(v&&typeof v==="object")fixItem(v)})}catch(e){}});
