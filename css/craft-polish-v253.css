@@ -1,0 +1,722 @@
+
+
+:root {
+  --cp-r-sm: 10px;
+  --cp-r-md: 16px;
+  --cp-r-pill: 999px;
+  --cp-sh-card: 0 1px 3px rgba(16, 44, 82, .05), 0 1px 2px rgba(16, 44, 82, .03);
+  --cp-sh-float: 0 10px 28px rgba(16, 44, 82, .10), 0 2px 6px rgba(16, 44, 82, .05);
+  --cp-navy: #102C52;
+  --cp-gold: #D4A138;
+  --cp-border: rgba(16, 44, 82, .10);
+  --cp-surface: #FFFFFF;
+  --cp-soft: #F7F9FC;
+}
+
+[data-theme="dark"] {
+  --cp-sh-card: 0 1px 3px rgba(0, 0, 0, .28);
+  --cp-sh-float: 0 12px 32px rgba(0, 0, 0, .42);
+  --cp-border: rgba(148, 163, 184, .16);
+  --cp-surface: #131D2E;
+  --cp-soft: #182338;
+}
+
+
+html body #skdDuelBanner,
+html body .skd-pre,
+html body .skd-mid,
+html body .skd-feyn,
+html body .skd-ls-stages,
+html body .pgx-card,
+html body .bp-card,
+html body .pg4-c,
+html body #skdTrophyCard,
+html body .ar-card,
+html body .ar-bf,
+html body .lcard {
+  background-image: none;
+  box-shadow: var(--cp-sh-card);
+  border-color: var(--cp-border);
+}
+
+html body #skdDuelBanner,
+html body .pgx-card,
+html body .bp-card,
+html body .pg4-c,
+html body #skdTrophyCard,
+html body .ar-card,
+html body .lcard {
+  background-color: var(--cp-surface);
+}
+
+html body .skd-pre,
+html body .skd-mid,
+html body .skd-feyn,
+html body .skd-ls-stages {
+  background-color: var(--cp-soft);
+}
+
+
+html body .skd-duel-bnr {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px 18px;
+  margin: 0 0 14px;
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-r-md);
+  background: var(--cp-surface);
+}
+
+.skd-duel-copy {
+  min-width: 200px;
+  flex: 1;
+}
+
+.skd-duel-t {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink, #102C52);
+  margin-bottom: 2px;
+}
+
+.skd-duel-s {
+  font-size: 12.5px;
+  color: var(--ink-soft, #556275);
+}
+
+.skd-duel-acts {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.skd-duel-pri {
+  padding: 8px 14px;
+  border-radius: var(--cp-r-sm);
+  border: 0;
+  background: var(--cp-navy);
+  color: #FFFFFF;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.skd-duel-sec {
+  padding: 8px 14px;
+  border-radius: var(--cp-r-sm);
+  border: 1px solid var(--cp-border);
+  background: transparent;
+  color: var(--ink, #102C52);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+[data-theme="dark"] .skd-duel-t { color: #F1F5F9; }
+[data-theme="dark"] .skd-duel-s { color: #94A3B8; }
+[data-theme="dark"] .skd-duel-pri { background: var(--cp-gold); color: #0D1626; }
+[data-theme="dark"] .skd-duel-sec { color: #E2E8F0; border-color: rgba(148, 163, 184, .28); }
+
+
+html body .pgx-card,
+html body .bp-card,
+html body .pg4-c,
+html body #skdTrophyCard,
+html body .skd-pre,
+html body .skd-mid,
+html body .skd-feyn,
+html body .skd-ls-stages,
+html body .ar-card,
+html body .ar-bf,
+html body .lcard,
+html body .mc,
+html body .card {
+  border-radius: var(--cp-r-md);
+}
+
+html body .pgx-btn,
+html body .bat-acts button,
+html body .skd-ltool button,
+html body .skd-pre-opt,
+html body .ar-o,
+html body .opt,
+html body input[type="text"],
+html body input[type="search"],
+html body input[type="tel"],
+html body textarea,
+html body select {
+  border-radius: var(--cp-r-sm);
+}
+
+html body .skd-ls-btn,
+html body .skd-u-pill,
+html body .ar-badge,
+html body .skd-doa-pill {
+  border-radius: var(--cp-r-pill);
+}
+
+
+html body #lesson .tabs2 {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 5px !important;
+  padding: 5px !important;
+  border-radius: 14px !important;
+  background: var(--cp-soft) !important;
+  border: 1px solid var(--cp-border) !important;
+  box-shadow: none !important;
+  margin: 10px 0 12px !important;
+}
+
+html body #lesson .tabs2:has(> button:nth-child(3)) {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
+
+html body #lesson .tabs2 > button {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 7px !important;
+  min-height: 42px !important;
+  padding: 8px 12px !important;
+  border-radius: 10px !important;
+  border: 1px solid transparent !important;
+  background: transparent !important;
+  color: var(--ink-soft, #475569) !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+  transition: background .15s ease, color .15s ease, box-shadow .15s ease !important;
+}
+
+html body #lesson .tabs2 > button.is-active,
+html body #lesson .tabs2 > button.is-on-lab {
+  background: var(--cp-surface) !important;
+  color: var(--cp-navy) !important;
+  border-color: var(--cp-border) !important;
+  box-shadow: 0 1px 3px rgba(16, 44, 82, .08) !important;
+}
+
+html[data-theme="dark"] body #lesson .tabs2 > button {
+  color: #94A3B8 !important;
+}
+
+html[data-theme="dark"] body #lesson .tabs2 > button.is-active,
+html[data-theme="dark"] body #lesson .tabs2 > button.is-on-lab {
+  background: #1B2942 !important;
+  color: #F8FAFC !important;
+  border-color: rgba(148, 163, 184, .22) !important;
+}
+
+
+html body #lesson .tabs2 > button[data-skd-labtab]::before {
+  display: none !important;
+  content: none !important;
+}
+
+html body #lesson .tabs2 > button .skd-lt-ic {
+  flex: none;
+  opacity: .85;
+}
+
+@media (max-width: 560px) {
+  html body #lesson .tabs2 {
+    gap: 4px !important;
+    padding: 4px !important;
+  }
+  html body #lesson .tabs2 > button {
+    min-width: 0 !important;
+    overflow: hidden !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    font-size: 11.5px !important;
+    line-height: 1.25 !important;
+    padding: 7px 4px !important;
+    gap: 3px !important;
+    text-align: center !important;
+    white-space: normal !important;
+  }
+  html body #lesson .tabs2 > button::before,
+  html body #lesson .tabs2 > button .skd-lt-ic,
+  html body #lesson .tabs2 > button svg {
+    display: none !important;
+  }
+  html body #lesson .tabs2 > button .tb-n {
+    font-size: 10.5px !important;
+    padding: 1px 6px !important;
+  }
+}
+
+
+html body #lesson #skdToc {
+  margin: 0 0 12px !important;
+  padding: 0 !important;
+  min-height: 0 !important;
+  border-radius: 12px !important;
+  background: var(--cp-surface) !important;
+  border: 1px solid var(--cp-border) !important;
+  box-shadow: none !important;
+  overflow: hidden !important;
+}
+
+html body #lesson #skdToc > summary {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 11px 14px !important;
+  margin: 0 !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  color: var(--ink, #102C52) !important;
+  cursor: pointer !important;
+  list-style: none !important;
+}
+
+html body #lesson #skdToc > summary::-webkit-details-marker {
+  display: none !important;
+}
+
+html body #lesson #skdToc > summary::after {
+  content: "▾";
+  font-size: 12px;
+  opacity: .65;
+  transition: transform .15s ease;
+}
+
+html body #lesson #skdToc[open] > summary::after {
+  transform: rotate(180deg);
+}
+
+html body #lesson #skdToc .toc-links {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 6px !important;
+  padding: 0 14px 12px !important;
+  border-top: 1px solid var(--cp-border) !important;
+  padding-top: 10px !important;
+}
+
+html body #lesson #skdToc:not([open]) .toc-links {
+  display: none !important;
+}
+
+
+html body #lesson .skd-motiv,
+html body #lesson #skdMotiv {
+  background: #FFFBEB !important;
+  background-image: none !important;
+  border: 1px solid rgba(212, 161, 56, .24) !important;
+  border-radius: 12px !important;
+  padding: 9px 14px !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  color: #102C52 !important;
+}
+
+html[data-theme="dark"] body #lesson .skd-motiv,
+html[data-theme="dark"] body #lesson #skdMotiv {
+  background: #172338 !important;
+  border-color: rgba(212, 161, 56, .30) !important;
+  color: #F1F5F9 !important;
+}
+
+
+html body .mc .mc,
+html body .mc .card,
+html body .pgx-card .card,
+html body .bp-card .card,
+html body .pg4-c .card,
+html body .skd-buku-card .card,
+html body .skd-pre .skd-pre-fb,
+html body .skd-mid .skd-pre-fb {
+  box-shadow: none;
+  border: 1px solid var(--cp-border);
+}
+
+
+html body .skd-ls-btn.is-on,
+html body .skd-ltool button.is-on {
+  background: var(--cp-navy);
+  color: #FFFFFF;
+  border-color: var(--cp-navy);
+}
+
+html[data-theme="dark"] body .skd-ls-btn.is-on,
+html[data-theme="dark"] body .skd-ltool button.is-on {
+  background: var(--cp-gold);
+  color: #0D1626;
+  border-color: var(--cp-gold);
+}
+
+
+html body button,
+html body .pgx-btn,
+html body .skd-ls-btn,
+html body .skd-u-pill,
+html body .skd-ltool button {
+  font-weight: 600;
+}
+
+html body .pgx-card h3,
+html body .bp-card h3,
+html body .pg4-c h3,
+html body #skdTrophyCard h3,
+html body .skd-feyn-h,
+html body .skd-mid-h {
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+
+html body .pgx-card,
+html body .bp-card,
+html body .pg4-c,
+html body #skdTrophyCard,
+html body .skd-pre,
+html body .skd-mid,
+html body .skd-feyn {
+  padding: 18px;
+}
+
+@media (min-width: 769px) {
+  html body .pgx-card,
+  html body .bp-card,
+  html body .pg4-c,
+  html body #skdTrophyCard,
+  html body .skd-pre,
+  html body .skd-mid,
+  html body .skd-feyn {
+    padding: 22px 24px;
+  }
+}
+
+
+html body #lesson .skd-ltool {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  overflow: visible !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  gap: 8px;
+  padding: 10px 12px;
+  background: var(--cp-surface);
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-r-md);
+  box-shadow: var(--cp-sh-card);
+}
+
+html body #lesson .skd-ltool .ltool-grp {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: flex-start !important;
+  align-items: center;
+  width: 100%;
+  gap: 6px;
+}
+
+html body #lesson .skd-ltool .ltool-more {
+  padding-top: 8px;
+  border-top: 1px solid var(--cp-border);
+}
+
+html body #lesson .skd-ltool .ltool-more[hidden] {
+  display: none !important;
+}
+
+html body #lesson .skd-ltool .ltool-more-btn {
+  margin-left: auto;
+}
+
+
+#lesson:has(.skd-ltool [data-act="doa"]) .skd-doa-pill {
+  display: none !important;
+}
+
+
+html body .ar-card[data-p="acak"] .ar-num,
+html body .ar-card[data-p="acak"] .ar-k {
+  font-size: 11px;
+  letter-spacing: -0.02em;
+}
+
+html body [data-ch] {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+html body .tbw,
+html body #ar .ar-q table,
+html body #lesson .qt table {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+html body .tbw table.tb,
+html body #ar table,
+html body #lesson .qt table {
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  font-size: 13.5px;
+  border-radius: var(--cp-r-sm);
+  overflow: hidden;
+}
+
+html body .tbw table.tb th,
+html body #ar table th,
+html body #lesson .qt table th {
+  padding: 8px 12px;
+  font-weight: 600;
+  text-align: center;
+  background: rgba(16, 44, 82, .07);
+  border: 1px solid var(--cp-border);
+}
+
+html body .tbw table.tb td,
+html body #ar table td,
+html body #lesson .qt table td {
+  padding: 7px 12px;
+  border: 1px solid var(--cp-border);
+  text-align: center;
+}
+
+html[data-theme="dark"] body .tbw table.tb th,
+html[data-theme="dark"] body #ar table th,
+html[data-theme="dark"] body #lesson .qt table th {
+  background: rgba(148, 163, 184, .12);
+  color: #F1F5F9;
+}
+
+
+html body #lesson .mc ul {
+  padding-left: 18px;
+  margin: 8px 0 12px;
+}
+
+html body #lesson .mc ul li {
+  line-height: 1.68;
+  margin-bottom: 6px;
+}
+
+html body #lesson .mc ul li::marker {
+  color: var(--cp-gold);
+}
+
+
+@media (max-width: 768px) {
+  
+  html body #pdOv,
+  html body #skdDoaOv,
+  html body #skdEndOv {
+    align-items: flex-end;
+    padding: 0;
+  }
+
+  html body #pdOv > div,
+  html body #skdDoaOv .skd-doa-card,
+  html body #skdEndBox {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 20px 20px 0 0;
+    padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+    position: relative;
+  }
+
+  html body #pdOv > div::before,
+  html body #skdDoaOv .skd-doa-card::before,
+  html body #skdEndBox::before {
+    content: "";
+    display: block;
+    width: 38px;
+    height: 4px;
+    border-radius: 999px;
+    background: rgba(148, 163, 184, .45);
+    margin: 0 auto 12px;
+  }
+
+  
+  html body #lesson .sgrp-nav button,
+  html body #lesson .ltabs button,
+  html body #lesson .tabs2 button {
+    min-height: 40px;
+    padding: 8px 14px;
+    scroll-margin-top: 72px;
+  }
+
+  
+  html body #kopiHome .kopi-offer {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 8px !important;
+  }
+
+  html body #kopiHome .kopi-offer .pv-btn {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    min-height: 36px;
+    padding: 6px 12px;
+    font-size: 12.5px;
+    margin-top: 4px;
+  }
+
+  
+  html body #uiTopBtn,
+  html body #mtTop,
+  html body #skdTocBtn,
+  html body .toc-fab {
+    bottom: calc(86px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+
+  html body #skdPomo,
+  html body #pmo,
+  html body [aria-label="Timer fokus belajar"] {
+    bottom: calc(88px + env(safe-area-inset-bottom, 0px)) !important;
+    left: 12px !important;
+    z-index: 120 !important;
+    pointer-events: auto !important;
+    transform: scale(0.92);
+    transform-origin: left bottom;
+  }
+
+  
+  html body:has(#lesson:not([hidden])) #pmo.paused {
+    font-size: 12px !important;
+    width: auto !important;
+    padding: 0 11px !important;
+    gap: 6px !important;
+    opacity: 1 !important;
+  }
+
+  html body:has(#lesson:not([hidden])) #pmo.paused::before {
+    content: none !important;
+  }
+
+  
+  html body #skdPadBtn {
+    bottom: calc(92px + env(safe-area-inset-bottom, 0px)) !important;
+    right: 12px !important;
+    padding: 7px 12px !important;
+    font-size: 12px !important;
+  }
+
+  html body:has(#arT) #skdPadBtn {
+    bottom: auto !important;
+    top: 58px !important;
+    right: 12px !important;
+  }
+
+  
+  html body .s-sug,
+  html body .srch-sug,
+  html body .coba-row {
+    flex-wrap: wrap !important;
+    overflow: visible !important;
+  }
+}
+
+
+html[data-theme="dark"] body .bp-card.pg-lock,
+html[data-theme="dark"] body #bpPanel .pg-lock {
+  background: #131D2E !important;
+  background-color: #131D2E !important;
+  border: 1px solid rgba(148, 163, 184, .22) !important;
+  color: #E6EDF7 !important;
+}
+
+html[data-theme="dark"] body .bp-card.pg-lock .bp-t,
+html[data-theme="dark"] body .bp-card.pg-lock h3 {
+  color: #F8FAFC !important;
+}
+
+html[data-theme="dark"] body .bp-card.pg-lock .bp-sub,
+html[data-theme="dark"] body .bp-card.pg-lock p {
+  color: #94A3B8 !important;
+}
+
+html[data-theme="dark"] body #skdEndBox .se-jumps button {
+  background: #1B2840 !important;
+  color: #E6EDF7 !important;
+  border-color: rgba(148, 163, 184, .24) !important;
+}
+
+
+html body .skd-frac > .fn,
+html body .skd-frac > .fd {
+  background: transparent !important;
+  background-color: transparent !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  border-top: 0 !important;
+  border-left: 0 !important;
+  border-right: 0 !important;
+}
+html body .skd-frac > .fn {
+  border-bottom: 1.5px solid currentColor !important;
+  padding: 0 .24em .12em !important;
+}
+html body .skd-frac > .fd {
+  border-bottom: 0 !important;
+  padding: .12em .24em 0 !important;
+}
+
+
+html body #pmo {
+  z-index: 120 !important;
+  pointer-events: auto !important;
+}
+
+html body:has(#lesson:not([hidden])) #pmo.paused {
+  font-size: 12.5px !important;
+  width: auto !important;
+  padding: 0 12px !important;
+  gap: 6px !important;
+  opacity: 1 !important;
+}
+
+html body:has(#lesson:not([hidden])) #pmo.paused::before {
+  content: none !important;
+}
+
+
+html[data-theme="dark"] body [style*="#FFFBEB"],
+html[data-theme="dark"] body [style*="#fffbeb"],
+html[data-theme="dark"] body [style*="#FEF3C7"],
+html[data-theme="dark"] body [style*="#FFF7ED"],
+html[data-theme="dark"] body [style*="#F0FDF4"],
+html[data-theme="dark"] body [style*="#ECFDF5"],
+html[data-theme="dark"] body [style*="#EFF6FF"],
+html[data-theme="dark"] body [style*="#F8FAFC"],
+html[data-theme="dark"] body [style*="background:#fff"],
+html[data-theme="dark"] body [style*="background: #fff"],
+html[data-theme="dark"] body [style*="background:#FFFFFF"],
+html[data-theme="dark"] body [style*="background-color:#fff"],
+html[data-theme="dark"] body [style*="background-color: #fff"] {
+  background: #162235 !important;
+  background-color: #162235 !important;
+  border-color: rgba(148, 163, 184, .20) !important;
+  color: #E6EDF7 !important;
+}
+
+html[data-theme="dark"] body [style*="color:#064E3B"],
+html[data-theme="dark"] body [style*="color:#047857"],
+html[data-theme="dark"] body [style*="color:#065F46"],
+html[data-theme="dark"] body [style*="color:#0F172A"],
+html[data-theme="dark"] body [style*="color:#102C52"],
+html[data-theme="dark"] body [style*="color:#1E293B"] {
+  color: #E6EDF7 !important;
+}

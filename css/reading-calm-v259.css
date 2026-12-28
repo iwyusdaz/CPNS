@@ -1,0 +1,787 @@
+
+
+
+html body #lesson .skd-motiv,
+html body #lesson #skdMotiv,
+html body #lesson .skd-flow {
+  display: none !important;
+}
+
+
+html body #lesson {
+  --rc-bg: #FFFFFF;
+  --rc-soft: #F8FAFC;
+  --rc-border: rgba(16, 44, 82, .10);
+  --rc-ink: #1E293B;
+  --rc-head: #0F172A;
+  --rc-muted: #556275;
+  --rc-navy: #102C52;
+  --rc-gold: #D4A138;
+}
+
+html[data-theme="dark"] body #lesson {
+  --rc-bg: #131D2E;
+  --rc-soft: #182338;
+  --rc-border: rgba(148, 163, 184, .16);
+  --rc-ink: #DCE6F4;
+  --rc-head: #F8FAFC;
+  --rc-muted: #94A3B8;
+  --rc-navy: #60A5FA;
+  --rc-gold: #E5B64C;
+}
+
+html body #lesson .lc.materi,
+html body #lesson .subm {
+  max-width: 780px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+html body #lesson .mc p,
+html body #lesson .lc.materi > p,
+html body #lesson .subm > p {
+  font-size: calc(15.5px * var(--fz, 1));
+  line-height: 1.76;
+  color: var(--rc-ink);
+  margin: 0 0 13px;
+}
+
+html body #lesson .mc h3,
+html body #lesson .mc h4,
+html body #lesson .lc.materi h3,
+html body #lesson .lc.materi h4,
+html body #lesson .subm h3,
+html body #lesson .subm h4 {
+  color: var(--rc-head);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.35;
+  margin: 22px 0 9px;
+}
+
+html body #lesson .mc h3,
+html body #lesson .lc.materi h3,
+html body #lesson .subm h3 {
+  font-size: calc(17px * var(--fz, 1));
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--rc-border);
+}
+
+html body #lesson .mc h4,
+html body #lesson .lc.materi h4,
+html body #lesson .subm h4 {
+  font-size: calc(15.5px * var(--fz, 1));
+  padding-left: 0 !important;
+  border-left: 0 !important;
+}
+html body #lesson h4::before {
+  display: none !important;
+}
+
+html body #lesson .mc > h3:first-child,
+html body #lesson .mc > h4:first-child,
+html body #lesson .mb > h3:first-child,
+html body #lesson .mb > h4:first-child {
+  margin-top: 4px;
+}
+
+html body #lesson .mc ul,
+html body #lesson .mc ol {
+  margin: 8px 0 14px;
+  padding-left: 20px;
+}
+
+html body #lesson .mc li {
+  font-size: calc(15px * var(--fz, 1));
+  line-height: 1.72;
+  color: var(--rc-ink);
+  margin-bottom: 7px;
+}
+
+
+html body #lesson details.mc,
+html body #lesson .mc {
+  background: var(--rc-bg);
+  border: 1px solid var(--rc-border);
+  border-radius: 14px;
+  margin: 0 0 14px;
+  box-shadow: 0 1px 2px rgba(16, 44, 82, .04);
+  overflow: hidden;
+}
+
+html body #lesson details.mc > summary {
+  padding: 15px 18px;
+  font-size: calc(15.5px * var(--fz, 1));
+  font-weight: 700;
+  color: var(--rc-head);
+  line-height: 1.4;
+}
+
+html body #lesson details.mc[open] > summary {
+  border-bottom: 1px solid var(--rc-border);
+}
+
+html body #lesson details.mc .mb {
+  padding: 16px 18px 18px;
+}
+
+@media (min-width: 769px) {
+  html body #lesson details.mc > summary {
+    padding: 16px 22px;
+  }
+  html body #lesson details.mc .mb {
+    padding: 18px 22px 22px;
+  }
+}
+
+
+html body #lesson .memo,
+html body #lesson .kv {
+  background: #FAF8F3 !important;
+  background-image: none !important;
+  border: 1px solid rgba(16, 44, 82, .11) !important;
+  border-left: 1px solid rgba(16, 44, 82, .11) !important;
+  border-radius: 12px !important;
+  padding: 15px 18px !important;
+  margin: 16px 0 !important;
+  box-shadow: none !important;
+  color: var(--rc-ink) !important;
+  line-height: 1.72;
+}
+
+html[data-theme="dark"] body #lesson .memo,
+html[data-theme="dark"] body #lesson .kv {
+  background: #172033 !important;
+  border-color: rgba(148, 163, 184, .18) !important;
+}
+
+html body #lesson .ex,
+html body #lesson .coret {
+  background: #F6F8FB !important;
+  background-image: none !important;
+  border: 1px solid rgba(16, 44, 82, .10) !important;
+  border-left: 1px solid rgba(16, 44, 82, .10) !important;
+  border-radius: 12px !important;
+  padding: 15px 18px !important;
+  margin: 16px 0 !important;
+  box-shadow: none !important;
+  color: var(--rc-ink) !important;
+}
+
+html[data-theme="dark"] body #lesson .ex,
+html[data-theme="dark"] body #lesson .coret {
+  background: #141D2E !important;
+  border-color: rgba(148, 163, 184, .18) !important;
+}
+
+
+html body #lesson .mc.prac .mb::before {
+  content: "Tebak dulu, baru buka jawaban" !important;
+  display: block;
+  font-size: 12.5px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.01em !important;
+  text-transform: none !important;
+  color: var(--rc-muted) !important;
+  margin: 0 0 10px !important;
+}
+
+html body #lesson .mc.prac .tg-kasus {
+  margin: 0 !important;
+  border: 1px solid var(--rc-border) !important;
+  border-left: 1px solid var(--rc-border) !important;
+  border-bottom: 0 !important;
+  border-radius: 0 !important;
+  background: var(--rc-bg) !important;
+  box-shadow: none !important;
+}
+
+html body #lesson .mc.prac .tg-kasus:first-of-type {
+  border-top-left-radius: 12px !important;
+  border-top-right-radius: 12px !important;
+}
+
+html body #lesson .mc.prac .tg-kasus:last-of-type {
+  border-bottom: 1px solid var(--rc-border) !important;
+  border-bottom-left-radius: 12px !important;
+  border-bottom-right-radius: 12px !important;
+}
+
+html body #lesson .mc.prac .tg-kasus > summary {
+  display: flex !important;
+  align-items: baseline !important;
+  gap: 10px !important;
+  padding: 14px 36px 14px 16px !important;
+  font-size: calc(15px * var(--fz, 1)) !important;
+  font-weight: 600 !important;
+  line-height: 1.55 !important;
+  color: var(--rc-head) !important;
+  position: relative !important;
+}
+
+html body #lesson .mc.prac .tg-kasus > summary::before,
+html body #lesson .mc.prac .tg-kasus[open] > summary::before {
+  content: counter(kasus, decimal-leading-zero) !important;
+  display: inline-block !important;
+  flex: none !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--rc-muted) !important;
+  font-size: 12.5px !important;
+  font-weight: 600 !important;
+  font-variant-numeric: tabular-nums !important;
+  letter-spacing: 0.02em !important;
+  text-transform: none !important;
+}
+
+html body #lesson .mc.prac .tg-kasus > summary::after,
+html body #lesson .mc.prac .mc[open] .tg-kasus > summary::after {
+  content: "▾" !important;
+  position: absolute !important;
+  right: 16px !important;
+  top: 15px !important;
+  margin: 0 !important;
+  font-size: 13px !important;
+  color: var(--rc-muted) !important;
+  transition: transform .15s ease !important;
+}
+
+html body #lesson .mc.prac .tg-kasus[open] > summary::after {
+  content: "▴" !important;
+}
+
+html body #lesson .mc.prac .tg-kasus > p {
+  margin: 0 !important;
+  padding: 12px 16px 15px 42px !important;
+  border-top: 1px solid var(--rc-border) !important;
+  background: var(--rc-soft) !important;
+  color: var(--rc-ink) !important;
+  font-size: calc(14.5px * var(--fz, 1)) !important;
+  font-weight: 400 !important;
+  line-height: 1.7 !important;
+}
+
+html body #lesson .mc.prac .tg-kasus > p::before {
+  content: "Pembahasan" !important;
+  display: block !important;
+  margin: 0 0 4px !important;
+  font-size: 11.5px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+  color: var(--rc-muted) !important;
+}
+
+
+html body #lesson .mc.key .mb li {
+  background: var(--rc-soft) !important;
+  border: 1px solid var(--rc-border) !important;
+  border-radius: 10px !important;
+  padding: 11px 14px 11px 28px !important;
+  margin: 0 0 8px !important;
+}
+
+html body #lesson .mc.key .mb li::before {
+  content: "•" !important;
+  left: 13px !important;
+  top: 11px !important;
+  width: auto !important;
+  height: auto !important;
+  background: transparent !important;
+  color: var(--rc-gold) !important;
+  font-size: 16px !important;
+  line-height: 1.4 !important;
+}
+
+html body #sim-butir .pv-ci,
+html body #sim-pasal .pv-ci {
+  border: 1px solid var(--rc-border) !important;
+  border-left: 1px solid var(--rc-border) !important;
+  border-radius: 12px !important;
+  background: var(--rc-soft) !important;
+}
+
+
+html body #lesson .analogi,
+html body #lesson .lc.materi .mb .anx,
+html body #lesson .anx {
+  background: var(--rc-bg) !important;
+  background-image: none !important;
+  border: 1px solid var(--rc-border) !important;
+  border-left: 1px solid var(--rc-border) !important;
+  border-radius: 12px !important;
+  padding: 18px 20px !important;
+  margin: 16px 0 !important;
+  box-shadow: none !important;
+  color: var(--rc-ink) !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  overflow-wrap: anywhere !important;
+}
+
+html[data-theme="dark"] body #lesson .analogi,
+html[data-theme="dark"] body #lesson .lc.materi .mb .anx,
+html[data-theme="dark"] body #lesson .anx {
+  background: var(--rc-bg) !important;
+  background-image: none !important;
+  border: 1px solid var(--rc-border) !important;
+  border-left: 1px solid var(--rc-border) !important;
+  box-shadow: none !important;
+}
+
+html body #lesson .mb .anx > b,
+html body #lesson .anx > b,
+html body #lesson .mb .anx > b:not(:first-child),
+html body #lesson .anx > b:not(:first-child) {
+  display: block !important;
+  width: auto !important;
+  margin: 14px 0 6px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  color: var(--rc-muted) !important;
+  font-size: 11.5px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+}
+
+html body #lesson .mb .anx > b:first-child,
+html body #lesson .anx > b:first-child {
+  margin-top: 0 !important;
+}
+
+
+html body #lesson .anx > b::before,
+html body #lesson .analogi::before,
+html body #lesson .analogi::after,
+html body #lesson .anx::before,
+html body #lesson .anx::after {
+  display: none !important;
+  content: none !important;
+}
+
+
+html body #lesson .qz .qfb {
+  margin-top: 12px !important;
+}
+
+html body #lesson .anx .anx-q {
+  display: block !important;
+  font-size: calc(15px * var(--fz, 1)) !important;
+  font-weight: 600 !important;
+  line-height: 1.65 !important;
+  color: var(--rc-head) !important;
+  margin: 4px 0 12px !important;
+}
+
+html body #lesson .anx .anx-o {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 0 !important;
+  margin: 8px 0 14px !important;
+  border-top: 1px solid var(--rc-border) !important;
+}
+
+html body #lesson .anx .anx-o > i {
+  display: flex !important;
+  align-items: baseline !important;
+  gap: 8px !important;
+  font-style: normal !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--rc-border) !important;
+  border-radius: 0 !important;
+  padding: 7px 2px !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+  color: var(--rc-ink) !important;
+  font-size: calc(14.5px * var(--fz, 1)) !important;
+  line-height: 1.5 !important;
+}
+
+html body #lesson .anx .anx-o > i > em {
+  display: inline-block !important;
+  flex: none !important;
+  width: 22px !important;
+  min-width: 22px !important;
+  height: auto !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--rc-head) !important;
+  font-style: normal !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  white-space: nowrap !important;
+  line-height: 1.5 !important;
+}
+
+html body #lesson .anx .anx-o > i > em::after {
+  content: ".";
+  display: inline !important;
+}
+
+html body #lesson .anx .anx-d {
+  margin: 10px 0 0 !important;
+  padding: 0 !important;
+  border: 1px solid var(--rc-border) !important;
+  border-radius: 10px !important;
+  background: var(--rc-soft) !important;
+  box-shadow: none !important;
+}
+
+html body #lesson .anx .anx-d > summary {
+  padding: 10px 14px !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+  color: var(--rc-head) !important;
+  cursor: pointer !important;
+}
+
+html body #lesson .anx .anx-a,
+html body #lesson .anx .anx-j {
+  display: block !important;
+  padding: 0 14px 10px !important;
+  font-size: calc(14px * var(--fz, 1)) !important;
+  line-height: 1.65 !important;
+  color: var(--rc-ink) !important;
+}
+
+html body #lesson .coret .tt {
+  display: inline-block;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--rc-navy);
+  margin-bottom: 8px;
+}
+
+html body #lesson .coret .ln {
+  font-size: calc(14.5px * var(--fz, 1));
+  line-height: 1.68;
+  margin: 4px 0;
+}
+
+
+html body #lesson .skd-ls-wrap {
+  margin: 0 0 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+html body #lesson .skd-ls-stages {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  padding: 2px 0 !important;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+html body #lesson .skd-pre,
+html body #lesson .skd-mid {
+  background: var(--rc-bg) !important;
+  border: 1px solid var(--rc-border) !important;
+  border-radius: 12px !important;
+  padding: 11px 14px !important;
+  margin: 0 0 12px !important;
+  box-shadow: none !important;
+}
+
+html body #lesson .skd-pre > summary,
+html body #lesson .skd-mid > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--rc-head);
+  cursor: pointer;
+  list-style: none;
+}
+
+html body #lesson .skd-pre > summary::-webkit-details-marker,
+html body #lesson .skd-mid > summary::-webkit-details-marker {
+  display: none;
+}
+
+
+html body #lesson .skd-feyn {
+  margin-top: 22px !important;
+  background: var(--rc-soft) !important;
+  border: 1px solid var(--rc-border) !important;
+  border-radius: 14px !important;
+}
+
+
+html[data-theme="dark"] body #lesson .sbt,
+html[data-theme="dark"] body #lesson .ltabs,
+html[data-theme="dark"] body #lesson .sub-tabs {
+  background: #0F172A !important;
+  border-color: rgba(148, 163, 184, .18) !important;
+}
+
+html[data-theme="dark"] body #lesson .sbt button,
+html[data-theme="dark"] body #lesson .ltabs button,
+html[data-theme="dark"] body #lesson .sub-tabs button {
+  color: #CBD5E1 !important;
+  background: transparent !important;
+}
+
+html[data-theme="dark"] body #lesson .sbt button.is-active,
+html[data-theme="dark"] body #lesson .sbt button.on,
+html[data-theme="dark"] body #lesson .ltabs button.is-active,
+html[data-theme="dark"] body #lesson .sub-tabs button.is-active {
+  background: #1B2942 !important;
+  color: #F8FAFC !important;
+  border-color: rgba(148, 163, 184, .28) !important;
+}
+
+html[data-theme="dark"] body #lesson .coret [style*="color:#0"],
+html[data-theme="dark"] body #lesson .coret [style*="color:#1"],
+html[data-theme="dark"] body #lesson .coret [style*="color:#2"],
+html[data-theme="dark"] body #lesson .coret [style*="color: #0"],
+html[data-theme="dark"] body #lesson .coret [style*="color: #1"] {
+  color: #E6EDF7 !important;
+}
+
+
+html body #lesson:has(.skd-ltool) .skd-u-bar {
+  display: none !important;
+}
+
+
+
+
+html body #lesson .sbt,
+html body #lesson .ltabs,
+html body #lesson .sub-tabs {
+  position: relative !important;
+  top: auto !important;
+  margin: 0 0 14px !important;
+  padding: 6px !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: flex-start !important;
+  align-items: center !important;
+  gap: 6px !important;
+  background: var(--rc-soft) !important;
+  border: 1px solid var(--rc-border) !important;
+  border-radius: 12px !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+  overflow: visible !important;
+  box-shadow: none !important;
+}
+
+html body #lesson .sbt button,
+html body #lesson .ltabs button,
+html body #lesson .sub-tabs button {
+  flex: 0 0 auto !important;
+  padding: 7px 14px !important;
+  min-height: 36px !important;
+  border-radius: 8px !important;
+  border: 1px solid transparent !important;
+  background: transparent !important;
+  color: var(--rc-muted) !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  white-space: nowrap !important;
+  box-shadow: none !important;
+}
+
+html body #lesson .sbt button.is-active,
+html body #lesson .sbt button.on,
+html body #lesson .ltabs button.is-active,
+html body #lesson .sub-tabs button.is-active {
+  background: var(--rc-bg) !important;
+  color: var(--rc-head) !important;
+  border-color: var(--rc-border) !important;
+  box-shadow: 0 1px 2px rgba(16, 44, 82, .06) !important;
+}
+
+
+html body #lesson .kv {
+  padding: 0 !important;
+  overflow: hidden !important;
+  background: var(--rc-bg) !important;
+  border: 1px solid var(--rc-border) !important;
+  border-radius: 12px !important;
+}
+
+html body #lesson .kv > div {
+  padding: 12px 16px !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--rc-border) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+html body #lesson .kv > div:last-child {
+  border-bottom: 0 !important;
+}
+
+html body #lesson .kv > div > b {
+  font-size: calc(14px * var(--fz, 1));
+  font-weight: 700;
+  color: var(--rc-head);
+}
+
+html body #lesson .kv > div > span {
+  font-size: calc(14.5px * var(--fz, 1));
+  line-height: 1.65;
+  color: var(--rc-ink);
+}
+
+
+html body #lesson .dwg,
+html body #lesson .skd-buku-card,
+html body #lesson .mc-cx {
+  background: var(--rc-bg) !important;
+  background-image: none !important;
+  border: 1px solid var(--rc-border) !important;
+  border-radius: 12px !important;
+  padding: 14px 16px !important;
+  margin: 16px 0 !important;
+  box-shadow: none !important;
+  overflow: hidden !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+html body #lesson .dwg svg,
+html body #lesson .skd-buku-card svg,
+html body #lesson .mc-cx svg,
+html body #lesson .vz svg {
+  max-width: 100% !important;
+  height: auto !important;
+  display: block;
+  margin: 0 auto;
+}
+
+html body #lesson .dwc {
+  margin: 10px 0 0 !important;
+  font-size: 13px !important;
+  line-height: 1.55 !important;
+  color: var(--rc-muted) !important;
+  text-align: center;
+}
+
+html body #lesson .bk-hd {
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+  color: var(--rc-muted) !important;
+  margin: 0 0 10px !important;
+  padding: 0 0 8px !important;
+  border-bottom: 1px solid var(--rc-border) !important;
+  background: transparent !important;
+}
+
+
+html body #lesson .fn:not(.skd-frac > .fn) {
+  background: #FAF8F3 !important;
+  border: 1px solid var(--rc-border) !important;
+  border-radius: 12px !important;
+  padding: 14px 16px !important;
+  margin: 14px 0 !important;
+  box-shadow: none !important;
+  color: var(--rc-ink) !important;
+}
+
+html[data-theme="dark"] body #lesson .fn:not(.skd-frac > .fn) {
+  background: #172033 !important;
+}
+
+
+html body #lesson .tbw {
+  margin: 16px 0 !important;
+  border: 1px solid var(--rc-border) !important;
+  border-radius: 12px !important;
+  background: var(--rc-bg) !important;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch;
+  box-shadow: none !important;
+}
+
+html body #lesson .tbw table.tb {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  margin: 0 !important;
+  border: 0 !important;
+  font-size: calc(14px * var(--fz, 1)) !important;
+}
+
+html body #lesson .tbw table.tb th {
+  background: var(--rc-soft) !important;
+  color: var(--rc-head) !important;
+  font-weight: 600 !important;
+  padding: 10px 13px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--rc-border) !important;
+  text-align: left !important;
+  line-height: 1.4 !important;
+}
+
+html body #lesson .tbw table.tb td {
+  padding: 10px 13px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--rc-border) !important;
+  color: var(--rc-ink) !important;
+  text-align: left !important;
+  line-height: 1.58 !important;
+  vertical-align: top !important;
+}
+
+html body #lesson .tbw table.tb tbody tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+html body #lesson .tbw table.tb tbody tr:nth-child(even) td {
+  background: rgba(16, 44, 82, .018);
+}
+
+html[data-theme="dark"] body #lesson .tbw table.tb tbody tr:nth-child(even) td {
+  background: rgba(148, 163, 184, .035);
+}
+
+
+html body #lesson .mctl {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  margin: 0 0 12px !important;
+  padding: 4px 2px !important;
+  font-size: 13px !important;
+  color: var(--rc-muted) !important;
+}
+
+html body #lesson .mctl button {
+  padding: 6px 12px !important;
+  border-radius: 8px !important;
+  border: 1px solid var(--rc-border) !important;
+  background: var(--rc-bg) !important;
+  color: var(--rc-head) !important;
+  font-size: 12.5px !important;
+  font-weight: 600 !important;
+}

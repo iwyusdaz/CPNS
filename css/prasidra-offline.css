@@ -1,0 +1,7 @@
+html:root body #liveCard,html:root body .live-card,html:root body .live-end,
+html:root body #kopiHome,html:root body #kopiThanks,html:root body .kopi,html:root body .kopi-thanks,
+html:root body .ab-kopi,html:root body [data-kopi],html:root body .kopi-btn,
+html:root body .ab-saran,html:root body [data-saran],
+html:root body a[href^="#TODO"],html:root body .kp-help{display:none!important}
+html:root body #nav .brand-mark,html:root body #navMiniLogo{background:#fff url("../assets/images/logo-mark.webp") center/cover no-repeat!important;border-radius:50%!important;border:0!important}
+html[data-theme=dark]:root body #nav .brand-mark,html[data-theme=dark]:root body #navMiniLogo{background:#090E20 url("../assets/images/logo-mark-dark.webp") center/cover no-repeat!important}
