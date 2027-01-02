@@ -19,7 +19,7 @@
     a.id='sawFab'; a.href=SAWERIA; a.target='_blank'; a.rel='noopener noreferrer';
     a.setAttribute('aria-label','Traktir kopi lewat Saweria');
     a.title='Traktir kopi lewat Saweria';
-    a.style.cssText='position:fixed;z-index:2147482000;right:14px;bottom:86px;width:46px;height:46px;'+
+    a.style.cssText='position:fixed;z-index:2147481000;right:14px;bottom:86px;width:46px;height:46px;'+
       'border-radius:50%;display:flex;align-items:center;justify-content:center;background:#102C52;'+
       'color:#FFD84A;box-shadow:0 4px 14px rgba(0,0,0,.28);text-decoration:none';
     a.innerHTML='<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" '+
