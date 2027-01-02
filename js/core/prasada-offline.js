@@ -19,7 +19,7 @@
     a.id='sawFab'; a.href=SAWERIA; a.target='_blank'; a.rel='noopener noreferrer';
     a.setAttribute('aria-label','Traktir kopi lewat Saweria');
     a.title='Traktir kopi lewat Saweria';
-    a.style.cssText='position:fixed;z-index:2147481000;right:14px;bottom:86px;width:46px;height:46px;'+
+    a.style.cssText='position:fixed;z-index:9000;right:14px;bottom:86px;width:46px;height:46px;'+
       'border-radius:50%;display:flex;align-items:center;justify-content:center;background:#102C52;'+
       'color:#FFD84A;box-shadow:0 4px 14px rgba(0,0,0,.28);text-decoration:none';
     a.innerHTML='<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" '+
@@ -29,7 +29,17 @@
     document.body.appendChild(a);
   }
 
-  function boot(){ try{hide()}catch(e){} try{donate()}catch(e){} }
+  var OV='.ob-ov,#skdOnbOv,.kp-ov.is-open,.lf-ov.is-open,.sg-ov.is-open,.sr-ov,.pd-ov:not([hidden]),[role="dialog"][aria-modal="true"]';
+  function syncFab(){
+    var a=document.getElementById('sawFab'); if(!a)return;
+    var busy=false;
+    document.querySelectorAll(OV).forEach(function(e){
+      if(e.getClientRects().length&&getComputedStyle(e).visibility!=='hidden'&&e.offsetParent!==null)busy=true;
+      else if(e.getClientRects().length&&getComputedStyle(e).position==='fixed')busy=true;
+    });
+    a.style.display=busy?'none':'flex';
+  }
+  function boot(){ try{hide()}catch(e){} try{donate()}catch(e){} try{syncFab()}catch(e){} }
 
   /* a click on the app's own donation entry opens Saweria instead of the old payment modal */
   document.addEventListener('click',function(e){
